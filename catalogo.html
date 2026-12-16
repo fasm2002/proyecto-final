@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta Digital y Armador de Pedido | Brasa Dorada Express</title>
+  <meta name="description" content="Explora nuestra carta de pollos a la brasa, parrillas y combos. Arma tu pedido y envíalo por WhatsApp.">
+  <meta name="keywords" content="carta pollería, precios pollo a la brasa, delivery">
+  <meta name="author" content="Equipo Desarrollo Web I - IESTP María Rosario Araoz Pinto">
+  <meta name="robots" content="index, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+  <header class="site-header">
+    <nav class="nav-flex" aria-label="Navegación principal">
+      <a href="index.html" class="brand-logo"><span class="brand-badge" aria-hidden="true">BD</span><span>Brasa Dorada Express</span></a>
+      <button type="button" id="btn-menu-toggle" class="menu-toggle-btn inline-flex items-center justify-center p-2 rounded-lg border border-stone-300 text-stone-900 hover:bg-stone-100" aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir o cerrar menú de navegación">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+      <ul id="nav-principal" class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="catalogo.html" aria-current="page">Carta</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="testimonios.html">Testimonios</a></li>
+          <li><a href="faq.html">Preguntas</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenido-principal" class="max-w-7xl mx-auto px-4 py-10">
+    <div class="mb-8"><span class="eslogan-pill">Carta Digital 2026</span><h1 class="text-4xl font-bold mb-2">Nuestra Carta y Armador de Pedido</h1><p class="text-stone-700">Filtra por categoría, agrega platos y calcula el total con delivery a tu distrito.</p></div>
+    <div class="flex flex-wrap gap-2 mb-4" role="group" aria-label="Filtrar platos por categoría">
+      <button type="button" class="btn-filtro-cat px-4 py-2 rounded-lg font-bold border border-stone-300 bg-red-800 text-white" data-categoria="Todas" aria-pressed="true">Todas (12)</button>
+      <button type="button" class="btn-filtro-cat px-4 py-2 rounded-lg font-bold border border-stone-300 bg-white text-stone-900" data-categoria="Pollos a la brasa" aria-pressed="false">Pollos a la brasa</button>
+      <button type="button" class="btn-filtro-cat px-4 py-2 rounded-lg font-bold border border-stone-300 bg-white text-stone-900" data-categoria="Parrillas y criollos" aria-pressed="false">Parrillas y criollos</button>
+      <button type="button" class="btn-filtro-cat px-4 py-2 rounded-lg font-bold border border-stone-300 bg-white text-stone-900" data-categoria="Combos familiares" aria-pressed="false">Combos familiares</button>
+      <button type="button" class="btn-filtro-cat px-4 py-2 rounded-lg font-bold border border-stone-300 bg-white text-stone-900" data-categoria="Bebidas y extras" aria-pressed="false">Bebidas y extras</button>
+    </div>
+    <p id="contador-resultados" class="text-sm font-semibold text-stone-700 mb-6" aria-live="polite">Mostrando 12 plato(s) en "Todas"</p>
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+      <section class="lg:col-span-2" aria-label="Listado de platos"><div id="catalogo-grid" class="grid-catalogo"></div></section>
+      <aside id="armador-pedido" class="bg-white p-6 rounded-xl border-2 border-red-800 shadow-md sticky top-24" aria-labelledby="titulo-armador">
+        <div class="flex items-center justify-between border-b border-stone-200 pb-3 mb-4"><h2 id="titulo-armador" class="text-2xl font-bold text-red-900 m-0">Tu Pedido</h2><button type="button" id="btn-vaciar-pedido" class="text-xs font-bold text-stone-600 underline hover:text-red-800">Vaciar lista</button></div>
+        <ul id="lista-pedido-items" class="list-none p-0 m-0 mb-4 max-h-72 overflow-y-auto"></ul>
+        <div class="mb-4"><label for="select-distrito" class="block text-sm font-bold text-stone-900 mb-1">Distrito de entrega (Lima Norte):</label><select id="select-distrito" class="w-full p-2.5 border border-stone-400 rounded-lg bg-white text-stone-900 font-semibold"><option value="">-- Selecciona tu distrito --</option></select></div>
+        <div class="bg-amber-50 p-4 rounded-lg border border-amber-200 space-y-2 mb-4" aria-live="polite">
+          <div class="flex justify-between text-sm"><span>Subtotal platos:</span><strong id="resumen-subtotal">S/ 0.00</strong></div>
+          <div class="flex justify-between text-sm"><span>Costo de delivery:</span><strong id="resumen-delivery">S/ 0.00</strong></div>
+          <div class="flex justify-between text-lg font-extrabold text-red-900 border-t border-amber-300 pt-2"><span>Total a pagar:</span><span id="resumen-total">S/ 0.00</span></div>
+        </div>
+        <p id="alerta-distrito" class="text-xs text-stone-700 mb-3" role="status"></p>
+        <a id="btn-enviar-whatsapp" href="#armador-pedido" target="_blank" rel="noopener noreferrer" class="btn-brasa w-full text-center opacity-50 pointer-events-none" aria-disabled="true">Enviar pedido por WhatsApp</a>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-flex">
+      <div>
+        <h2 class="text-xl font-bold text-white mb-2">Brasa Dorada Express</h2>
+        <p class="text-sm text-amber-100">«El sabor de la brasa, en tu mesa». Pollería artesanal con atención en local y delivery en Lima Norte desde 2019.</p>
+        <p class="text-xs text-amber-200 mt-2">Empresa ficticia creada con fines académicos · IESTP «María Rosario Araoz Pinto».</p>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold text-white mb-2">Nuestros Locales</h3>
+        <ul class="text-sm space-y-1 text-amber-100 list-none p-0 m-0">
+          <li><strong>Local Comas:</strong> Av. Universitaria Norte 4520, Comas</li>
+          <li><strong>Local Los Olivos:</strong> Av. Carlos Izaguirre 890, Los Olivos</li>
+          <li><strong>Horario:</strong> Lunes a domingo de 12:00 m. a 11:00 p. m.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold text-white mb-2">Enlaces Rápidos</h3>
+        <ul class="text-sm space-y-1 list-none p-0 m-0">
+          <li><a href="catalogo.html">Carta Digital y Armador de Pedido</a></li>
+          <li><a href="faq.html">Preguntas Frecuentes sobre Delivery</a></li>
+          <li><a href="contacto.html">Reservas, Reclamos y WhatsApp</a></li>
+          <li><a href="nosotros.html#creditos">Créditos de Imágenes y Licencias</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+  <script src="js/pedido.js" defer></script>
+</body>
+</html>
