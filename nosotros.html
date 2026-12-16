@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros | Brasa Dorada Express</title>
+  <meta name="description" content="Conoce la historia de Brasa Dorada Express, nuestros dos locales en Comas y Los Olivos, horarios y zonas de reparto.">
+  <meta name="keywords" content="nosotros Brasa Dorada, pollería Comas, pollería Los Olivos">
+  <meta name="author" content="Equipo Desarrollo Web I - IESTP María Rosario Araoz Pinto">
+  <meta name="robots" content="index, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+  <header class="site-header">
+    <nav class="nav-flex" aria-label="Navegación principal">
+      <a href="index.html" class="brand-logo"><span class="brand-badge" aria-hidden="true">BD</span><span>Brasa Dorada Express</span></a>
+      <button type="button" id="btn-menu-toggle" class="menu-toggle-btn inline-flex items-center justify-center p-2 rounded-lg border border-stone-300 text-stone-900 hover:bg-stone-100" aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir o cerrar menú de navegación">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+      <ul id="nav-principal" class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html" aria-current="page">Nosotros</a></li>
+          <li><a href="catalogo.html">Carta</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="testimonios.html">Testimonios</a></li>
+          <li><a href="faq.html">Preguntas</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenido-principal" class="max-w-6xl mx-auto px-4 py-10">
+    <section class="mb-10"><span class="eslogan-pill">Desde 2019 en Lima Norte</span><h1 class="text-4xl font-bold mb-4">Nuestra historia y pasión por la brasa</h1><p class="text-lg text-stone-800 mb-4">Brasa Dorada Express nació en 2019 en Comas para ofrecer pollo a la brasa jugoso con papas nativas crocantes a precios justos. Hoy contamos con dos sedes en Comas y Los Olivos.</p></section>
+    <section class="mb-12" aria-labelledby="titulo-locales"><h2 id="titulo-locales" class="text-3xl font-bold mb-6">Nuestros dos locales y horarios</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="card-flex"><img src="img/local-comas.webp" alt="Ilustración de referencia del local Comas" loading="lazy" width="800" height="500" class="h-52 w-full object-cover"><div class="acento-linea" aria-hidden="true"></div><div class="card-body-flex"><h3 class="text-2xl font-bold mb-2">Local Comas</h3><p class="text-stone-700 mb-1"><strong>Dirección:</strong> Av. Universitaria Norte 4520, Comas.</p><p class="text-stone-700"><strong>Horario:</strong> Lunes a domingo de 12:00 m. a 11:00 p. m.</p></div></article>
+        <article class="card-flex"><img src="img/local-olivos.webp" alt="Ilustración de referencia del local Los Olivos" loading="lazy" width="800" height="500" class="h-52 w-full object-cover"><div class="acento-linea" aria-hidden="true"></div><div class="card-body-flex"><h3 class="text-2xl font-bold mb-2">Local Los Olivos</h3><p class="text-stone-700 mb-1"><strong>Dirección:</strong> Av. Carlos Izaguirre 890, Los Olivos.</p><p class="text-stone-700"><strong>Horario:</strong> Lunes a domingo de 12:00 m. a 11:00 p. m.</p></div></article>
+      </div>
+    </section>
+    <section class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm mb-10" aria-labelledby="titulo-reparto">
+      <h2 id="titulo-reparto" class="text-2xl font-bold mb-4">Zonas de reparto y tarifas de delivery</h2>
+      <table class="w-full text-left border-collapse"><thead><tr class="bg-stone-900 text-white"><th class="p-3">Distrito</th><th class="p-3">Delivery</th><th class="p-3">Tiempo</th></tr></thead><tbody class="divide-y divide-stone-200"><tr><td class="p-3 font-semibold">Comas</td><td class="p-3">S/ 5.00</td><td class="p-3">25 - 35 min</td></tr><tr><td class="p-3 font-semibold">Los Olivos</td><td class="p-3">S/ 5.00</td><td class="p-3">25 - 35 min</td></tr><tr><td class="p-3 font-semibold">Independencia</td><td class="p-3">S/ 7.00</td><td class="p-3">30 - 40 min</td></tr><tr><td class="p-3 font-semibold">San Martín de Porres</td><td class="p-3">S/ 8.00</td><td class="p-3">35 - 45 min</td></tr><tr><td class="p-3 font-semibold">Carabayllo</td><td class="p-3">S/ 8.50</td><td class="p-3">35 - 45 min</td></tr><tr><td class="p-3 font-semibold">Puente Piedra</td><td class="p-3">S/ 10.00</td><td class="p-3">40 - 50 min</td></tr></tbody></table>
+    </section>
+    <section id="creditos" class="bg-amber-50 p-6 rounded-xl border border-amber-300"><h2 class="text-xl font-bold mb-2">Créditos de imágenes y aviso académico</h2><p class="text-sm text-stone-800 m-0">Todas las imágenes son ilustraciones gráficas de referencia generadas localmente con fines académicos para Desarrollo Web I (IESTP «María Rosario Araoz Pinto»).</p></section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-flex">
+      <div>
+        <h2 class="text-xl font-bold text-white mb-2">Brasa Dorada Express</h2>
+        <p class="text-sm text-amber-100">«El sabor de la brasa, en tu mesa». Pollería artesanal con atención en local y delivery en Lima Norte desde 2019.</p>
+        <p class="text-xs text-amber-200 mt-2">Empresa ficticia creada con fines académicos · IESTP «María Rosario Araoz Pinto».</p>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold text-white mb-2">Nuestros Locales</h3>
+        <ul class="text-sm space-y-1 text-amber-100 list-none p-0 m-0">
+          <li><strong>Local Comas:</strong> Av. Universitaria Norte 4520, Comas</li>
+          <li><strong>Local Los Olivos:</strong> Av. Carlos Izaguirre 890, Los Olivos</li>
+          <li><strong>Horario:</strong> Lunes a domingo de 12:00 m. a 11:00 p. m.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold text-white mb-2">Enlaces Rápidos</h3>
+        <ul class="text-sm space-y-1 list-none p-0 m-0">
+          <li><a href="catalogo.html">Carta Digital y Armador de Pedido</a></li>
+          <li><a href="faq.html">Preguntas Frecuentes sobre Delivery</a></li>
+          <li><a href="contacto.html">Reservas, Reclamos y WhatsApp</a></li>
+          <li><a href="nosotros.html#creditos">Créditos de Imágenes y Licencias</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
