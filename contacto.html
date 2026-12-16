@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Brasa Dorada Express</title>
+  <meta name="description" content="Formulario de contacto, pedidos grandes y WhatsApp de Brasa Dorada Express.">
+  <meta name="keywords" content="contacto Brasa Dorada, WhatsApp delivery">
+  <meta name="author" content="Equipo Desarrollo Web I - IESTP María Rosario Araoz Pinto">
+  <meta name="robots" content="index, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+  <header class="site-header">
+    <nav class="nav-flex" aria-label="Navegación principal">
+      <a href="index.html" class="brand-logo"><span class="brand-badge" aria-hidden="true">BD</span><span>Brasa Dorada Express</span></a>
+      <button type="button" id="btn-menu-toggle" class="menu-toggle-btn inline-flex items-center justify-center p-2 rounded-lg border border-stone-300 text-stone-900 hover:bg-stone-100" aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir o cerrar menú de navegación">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+      <ul id="nav-principal" class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="catalogo.html">Carta</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="testimonios.html">Testimonios</a></li>
+          <li><a href="faq.html">Preguntas</a></li>
+          <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenido-principal" class="max-w-6xl mx-auto px-4 py-10">
+    <div class="mb-8"><span class="eslogan-pill">Atención directa</span><h1 class="text-4xl font-bold mb-2">Contacto, Reservas y Consultas</h1><p class="text-stone-700">Completa el formulario (no ingreses datos personales reales; simulación académica).</p></div>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <section class="bg-white p-6 rounded-xl border border-stone-300 shadow-sm" aria-labelledby="titulo-form">
+        <h2 id="titulo-form" class="text-2xl font-bold mb-4">Envíanos tu solicitud</h2>
+        <form id="form-contacto" novalidate class="space-y-4">
+          <div><label for="campo-nombre" class="block font-bold text-sm mb-1">Nombre completo *</label><input type="text" id="campo-nombre" name="nombre" required minlength="3" maxlength="60" placeholder="Ej. Katherine Mendoza" aria-describedby="error-campo-nombre" class="w-full p-2.5 border border-stone-400 rounded-lg"><p id="error-campo-nombre" class="text-xs font-bold text-red-800 mt-1 m-0" aria-live="polite"></p></div>
+          <div><label for="campo-celular" class="block font-bold text-sm mb-1">Celular (9 dígitos) *</label><input type="tel" id="campo-celular" name="celular" required pattern="^9[0-9]{8}$" maxlength="9" placeholder="Ej. 987654321" aria-describedby="error-campo-celular" class="w-full p-2.5 border border-stone-400 rounded-lg"><p id="error-campo-celular" class="text-xs font-bold text-red-800 mt-1 m-0" aria-live="polite"></p></div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div><label for="campo-distrito" class="block font-bold text-sm mb-1">Distrito *</label><select id="campo-distrito" name="distrito" required aria-describedby="error-campo-distrito" class="w-full p-2.5 border border-stone-400 rounded-lg bg-white"><option value="">-- Selecciona --</option><option value="Comas">Comas</option><option value="Los Olivos">Los Olivos</option><option value="Independencia">Independencia</option><option value="San Martín de Porres">San Martín de Porres</option><option value="Carabayllo">Carabayllo</option><option value="Puente Piedra">Puente Piedra</option></select><p id="error-campo-distrito" class="text-xs font-bold text-red-800 mt-1 m-0" aria-live="polite"></p></div>
+            <div><label for="campo-tipo" class="block font-bold text-sm mb-1">Tipo de consulta *</label><select id="campo-tipo" name="tipo" required aria-describedby="error-campo-tipo" class="w-full p-2.5 border border-stone-400 rounded-lg bg-white"><option value="">-- Selecciona --</option><option value="pedido_grande">Pedido grande / Evento</option><option value="reclamo">Reclamo</option><option value="sugerencia">Sugerencia</option></select><p id="error-campo-tipo" class="text-xs font-bold text-red-800 mt-1 m-0" aria-live="polite"></p></div>
+          </div>
+          <div><label for="campo-fecha" class="block font-bold text-sm mb-1">Fecha y hora deseada *</label><input type="datetime-local" id="campo-fecha" name="fecha" required aria-describedby="error-campo-fecha" class="w-full p-2.5 border border-stone-400 rounded-lg"><p id="error-campo-fecha" class="text-xs font-bold text-red-800 mt-1 m-0" aria-live="polite"></p></div>
+          <div><label for="campo-mensaje" class="block font-bold text-sm mb-1">Mensaje *</label><textarea id="campo-mensaje" name="mensaje" rows="4" required minlength="10" placeholder="Detalle de tu consulta..." aria-describedby="error-campo-mensaje" class="w-full p-2.5 border border-stone-400 rounded-lg"></textarea><p id="error-campo-mensaje" class="text-xs font-bold text-red-800 mt-1 m-0" aria-live="polite"></p></div>
+          <button type="submit" class="btn-brasa w-full">Enviar solicitud</button>
+        </form>
+        <div id="estado-formulario" role="status" aria-live="polite"></div>
+      </section>
+      <section class="space-y-6" aria-labelledby="titulo-ubicacion">
+        <div class="bg-white p-6 rounded-xl border border-stone-300 shadow-sm"><h2 id="titulo-ubicacion" class="text-2xl font-bold mb-3">Nuestros Locales y WhatsApp</h2><a href="https://wa.me/51987654321?text=Hola%20Brasa%20Dorada%20Express%2C%20quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener noreferrer" class="btn-brasa mb-4">Chatear por WhatsApp (+51 987 654 321)</a><div class="space-y-2 text-sm text-stone-800 border-t border-stone-200 pt-4"><p class="m-0"><strong>Sede Comas:</strong> Av. Universitaria Norte 4520, Comas</p><p class="m-0"><strong>Sede Los Olivos:</strong> Av. Carlos Izaguirre 890, Los Olivos</p></div></div>
+        <div class="bg-white p-6 rounded-xl border border-stone-300 shadow-sm"><h3 class="text-xl font-bold mb-3">Conoce nuestro proceso al carbón</h3><div class="grid grid-cols-2 gap-3 mb-3"><img src="img/equipo-cocina.webp" alt="Ilustración de referencia del equipo de cocina" loading="lazy" width="800" height="500" class="rounded-lg h-36 w-full object-cover"><img src="img/pollo-entero.webp" alt="Ilustración de referencia de pollo entero a la brasa" loading="lazy" width="600" height="400" class="rounded-lg h-36 w-full object-cover"></div><p class="text-xs text-stone-600 m-0">Preparación artesanal al carbón vegetal con papas nativas frescas.</p></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-flex">
+      <div>
+        <h2 class="text-xl font-bold text-white mb-2">Brasa Dorada Express</h2>
+        <p class="text-sm text-amber-100">«El sabor de la brasa, en tu mesa». Pollería artesanal con atención en local y delivery en Lima Norte desde 2019.</p>
+        <p class="text-xs text-amber-200 mt-2">Empresa ficticia creada con fines académicos · IESTP «María Rosario Araoz Pinto».</p>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold text-white mb-2">Nuestros Locales</h3>
+        <ul class="text-sm space-y-1 text-amber-100 list-none p-0 m-0">
+          <li><strong>Local Comas:</strong> Av. Universitaria Norte 4520, Comas</li>
+          <li><strong>Local Los Olivos:</strong> Av. Carlos Izaguirre 890, Los Olivos</li>
+          <li><strong>Horario:</strong> Lunes a domingo de 12:00 m. a 11:00 p. m.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold text-white mb-2">Enlaces Rápidos</h3>
+        <ul class="text-sm space-y-1 list-none p-0 m-0">
+          <li><a href="catalogo.html">Carta Digital y Armador de Pedido</a></li>
+          <li><a href="faq.html">Preguntas Frecuentes sobre Delivery</a></li>
+          <li><a href="contacto.html">Reservas, Reclamos y WhatsApp</a></li>
+          <li><a href="nosotros.html#creditos">Créditos de Imágenes y Licencias</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+  <script src="js/validacion.js" defer></script>
+</body>
+</html>
