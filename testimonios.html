@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testimonios | Brasa Dorada Express</title>
+  <meta name="description" content="Testimonios de ejemplo sobre Brasa Dorada Express.">
+  <meta name="keywords" content="testimonios Brasa Dorada">
+  <meta name="author" content="Equipo Desarrollo Web I - IESTP María Rosario Araoz Pinto">
+  <meta name="robots" content="index, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+  <header class="site-header">
+    <nav class="nav-flex" aria-label="Navegación principal">
+      <a href="index.html" class="brand-logo"><span class="brand-badge" aria-hidden="true">BD</span><span>Brasa Dorada Express</span></a>
+      <button type="button" id="btn-menu-toggle" class="menu-toggle-btn inline-flex items-center justify-center p-2 rounded-lg border border-stone-300 text-stone-900 hover:bg-stone-100" aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir o cerrar menú de navegación">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+      <ul id="nav-principal" class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="catalogo.html">Carta</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="testimonios.html" aria-current="page">Testimonios</a></li>
+          <li><a href="faq.html">Preguntas</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenido-principal" class="max-w-4xl mx-auto px-4 py-10">
+    <div class="mb-8"><span class="eslogan-pill">Experiencias en Lima Norte</span><h1 class="text-4xl font-bold mb-2">Lo que dicen nuestros clientes</h1><p class="text-stone-700">Nota: Los siguientes 4 comentarios son <strong>testimonios de ejemplo (ficticios)</strong> con fines académicos.</p></div>
+    <section id="carrusel-testimonios" class="bg-white p-6 md:p-8 rounded-xl border-2 border-stone-200 shadow-md" aria-roledescription="carrusel" aria-label="Testimonios de ejemplo">
+      <div class="mb-4">
+        <article class="testimonio-slide"><span class="inline-block text-xs font-bold bg-amber-100 text-stone-900 px-2.5 py-1 rounded mb-3">Testimonio de ejemplo (ficticio)</span><blockquote class="text-xl italic text-stone-900 mb-4 m-0">«Pedimos el Combo Familiar un domingo al mediodía desde el celular. El armador de pedido nos mostró el costo exacto con delivery a Comas.»</blockquote><p class="font-bold text-red-900 m-0">— Katherine M. (Comas)</p></article>
+        <article class="testimonio-slide" hidden><span class="inline-block text-xs font-bold bg-amber-100 text-stone-900 px-2.5 py-1 rounded mb-3">Testimonio de ejemplo (ficticio)</span><blockquote class="text-xl italic text-stone-900 mb-4 m-0">«El Combo Estudiante es perfecto cuando salgo de clases en Los Olivos. Económico y bien servido.»</blockquote><p class="font-bold text-red-900 m-0">— Jhon R. (Los Olivos)</p></article>
+        <article class="testimonio-slide" hidden><span class="inline-block text-xs font-bold bg-amber-100 text-stone-900 px-2.5 py-1 rounded mb-3">Testimonio de ejemplo (ficticio)</span><blockquote class="text-xl italic text-stone-900 mb-4 m-0">«Los anticuchos de corazón y la chicha morada son los favoritos de mi familia en Av. Carlos Izaguirre.»</blockquote><p class="font-bold text-red-900 m-0">— Patricia G. (Independencia)</p></article>
+        <article class="testimonio-slide" hidden><span class="inline-block text-xs font-bold bg-amber-100 text-stone-900 px-2.5 py-1 rounded mb-3">Testimonio de ejemplo (ficticio)</span><blockquote class="text-xl italic text-stone-900 mb-4 m-0">«Coordinamos un pedido grande para una reunión de oficina y todo llegó puntual y con cremas completas.»</blockquote><p class="font-bold text-red-900 m-0">— Carlos V. (San Martín de Porres)</p></article>
+      </div>
+      <div class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-stone-200"><p id="carrusel-estado" class="text-sm font-semibold text-stone-700 m-0" aria-live="polite">Mostrando testimonio de ejemplo 1 de 4</p><div class="flex gap-2"><button type="button" id="btn-testimonio-prev" class="btn-brasa">← Anterior</button><button type="button" id="btn-testimonio-next" class="btn-brasa">Siguiente →</button></div></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-flex">
+      <div>
+        <h2 class="text-xl font-bold text-white mb-2">Brasa Dorada Express</h2>
+        <p class="text-sm text-amber-100">«El sabor de la brasa, en tu mesa». Pollería artesanal con atención en local y delivery en Lima Norte desde 2019.</p>
+        <p class="text-xs text-amber-200 mt-2">Empresa ficticia creada con fines académicos · IESTP «María Rosario Araoz Pinto».</p>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold text-white mb-2">Nuestros Locales</h3>
+        <ul class="text-sm space-y-1 text-amber-100 list-none p-0 m-0">
+          <li><strong>Local Comas:</strong> Av. Universitaria Norte 4520, Comas</li>
+          <li><strong>Local Los Olivos:</strong> Av. Carlos Izaguirre 890, Los Olivos</li>
+          <li><strong>Horario:</strong> Lunes a domingo de 12:00 m. a 11:00 p. m.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold text-white mb-2">Enlaces Rápidos</h3>
+        <ul class="text-sm space-y-1 list-none p-0 m-0">
+          <li><a href="catalogo.html">Carta Digital y Armador de Pedido</a></li>
+          <li><a href="faq.html">Preguntas Frecuentes sobre Delivery</a></li>
+          <li><a href="contacto.html">Reservas, Reclamos y WhatsApp</a></li>
+          <li><a href="nosotros.html#creditos">Créditos de Imágenes y Licencias</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
