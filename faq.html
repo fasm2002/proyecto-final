@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preguntas Frecuentes | Brasa Dorada Express</title>
+  <meta name="description" content="Preguntas frecuentes sobre delivery, horarios y pagos en Brasa Dorada Express.">
+  <meta name="keywords" content="preguntas frecuentes Brasa Dorada">
+  <meta name="author" content="Equipo Desarrollo Web I - IESTP María Rosario Araoz Pinto">
+  <meta name="robots" content="index, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+  <header class="site-header">
+    <nav class="nav-flex" aria-label="Navegación principal">
+      <a href="index.html" class="brand-logo"><span class="brand-badge" aria-hidden="true">BD</span><span>Brasa Dorada Express</span></a>
+      <button type="button" id="btn-menu-toggle" class="menu-toggle-btn inline-flex items-center justify-center p-2 rounded-lg border border-stone-300 text-stone-900 hover:bg-stone-100" aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir o cerrar menú de navegación">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+      <ul id="nav-principal" class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="catalogo.html">Carta</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="testimonios.html">Testimonios</a></li>
+          <li><a href="faq.html" aria-current="page">Preguntas</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenido-principal" class="max-w-4xl mx-auto px-4 py-10">
+    <div class="mb-8"><span class="eslogan-pill">Centro de Ayuda</span><h1 class="text-4xl font-bold mb-2">Preguntas Frecuentes</h1><p class="text-stone-700">Haz clic o usa las flechas del teclado para desplegar cada respuesta.</p></div>
+    <section class="space-y-3" aria-label="Lista de preguntas frecuentes">
+      <div class="bg-white rounded-xl border border-stone-300 overflow-hidden shadow-sm"><h2 class="m-0 text-lg"><button type="button" class="accordion-trigger w-full flex items-center justify-between p-4 text-left font-bold text-stone-900 hover:bg-amber-50" aria-expanded="true" aria-controls="faq-panel-1"><span>¿A qué distritos hacen delivery?</span><span class="acc-icon text-xl font-extrabold text-red-800 ml-3" aria-hidden="true">−</span></button></h2><div id="faq-panel-1" class="accordion-panel p-4 pt-0 text-stone-700 border-t border-stone-100"><p class="m-0 pt-3">Realizamos entregas en Comas, Los Olivos, Independencia, San Martín de Porres, Carabayllo y Puente Piedra.</p></div></div>
+      <div class="bg-white rounded-xl border border-stone-300 overflow-hidden shadow-sm"><h2 class="m-0 text-lg"><button type="button" class="accordion-trigger w-full flex items-center justify-between p-4 text-left font-bold text-stone-900 hover:bg-amber-50" aria-expanded="false" aria-controls="faq-panel-2"><span>¿Cuánto cuesta el delivery?</span><span class="acc-icon text-xl font-extrabold text-red-800 ml-3" aria-hidden="true">+</span></button></h2><div id="faq-panel-2" class="accordion-panel p-4 pt-0 text-stone-700 border-t border-stone-100" hidden><p class="m-0 pt-3">S/ 5.00 en Comas y Los Olivos, S/ 7.00 en Independencia, S/ 8.00 en SMP, S/ 8.50 en Carabayllo y S/ 10.00 en Puente Piedra.</p></div></div>
+      <div class="bg-white rounded-xl border border-stone-300 overflow-hidden shadow-sm"><h2 class="m-0 text-lg"><button type="button" class="accordion-trigger w-full flex items-center justify-between p-4 text-left font-bold text-stone-900 hover:bg-amber-50" aria-expanded="false" aria-controls="faq-panel-3"><span>¿Cuál es el horario de atención?</span><span class="acc-icon text-xl font-extrabold text-red-800 ml-3" aria-hidden="true">+</span></button></h2><div id="faq-panel-3" class="accordion-panel p-4 pt-0 text-stone-700 border-t border-stone-100" hidden><p class="m-0 pt-3">Atendemos de lunes a domingo de 12:00 m. a 11:00 p. m. en local y delivery.</p></div></div>
+      <div class="bg-white rounded-xl border border-stone-300 overflow-hidden shadow-sm"><h2 class="m-0 text-lg"><button type="button" class="accordion-trigger w-full flex items-center justify-between p-4 text-left font-bold text-stone-900 hover:bg-amber-50" aria-expanded="false" aria-controls="faq-panel-4"><span>¿Aceptan pagos con billeteras digitales?</span><span class="acc-icon text-xl font-extrabold text-red-800 ml-3" aria-hidden="true">+</span></button></h2><div id="faq-panel-4" class="accordion-panel p-4 pt-0 text-stone-700 border-t border-stone-100" hidden><p class="m-0 pt-3">Sí, aceptamos Yape, Plin, tarjetas de débito/crédito con POS inalámbrico y efectivo.</p></div></div>
+      <div class="bg-white rounded-xl border border-stone-300 overflow-hidden shadow-sm"><h2 class="m-0 text-lg"><button type="button" class="accordion-trigger w-full flex items-center justify-between p-4 text-left font-bold text-stone-900 hover:bg-amber-50" aria-expanded="false" aria-controls="faq-panel-5"><span>¿Cómo presento un reclamo?</span><span class="acc-icon text-xl font-extrabold text-red-800 ml-3" aria-hidden="true">+</span></button></h2><div id="faq-panel-5" class="accordion-panel p-4 pt-0 text-stone-700 border-t border-stone-100" hidden><p class="m-0 pt-3">Desde la página de Contacto eligiendo el motivo «Reclamo» o escribiendo a nuestro WhatsApp directo.</p></div></div>
+      <div class="bg-white rounded-xl border border-stone-300 overflow-hidden shadow-sm"><h2 class="m-0 text-lg"><button type="button" class="accordion-trigger w-full flex items-center justify-between p-4 text-left font-bold text-stone-900 hover:bg-amber-50" aria-expanded="false" aria-controls="faq-panel-6"><span>¿Reciben pedidos para eventos?</span><span class="acc-icon text-xl font-extrabold text-red-800 ml-3" aria-hidden="true">+</span></button></h2><div id="faq-panel-6" class="accordion-panel p-4 pt-0 text-stone-700 border-t border-stone-100" hidden><p class="m-0 pt-3">Sí, preparamos pedidos grandes para reuniones y eventos con 24 horas de anticipación.</p></div></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-flex">
+      <div>
+        <h2 class="text-xl font-bold text-white mb-2">Brasa Dorada Express</h2>
+        <p class="text-sm text-amber-100">«El sabor de la brasa, en tu mesa». Pollería artesanal con atención en local y delivery en Lima Norte desde 2019.</p>
+        <p class="text-xs text-amber-200 mt-2">Empresa ficticia creada con fines académicos · IESTP «María Rosario Araoz Pinto».</p>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold text-white mb-2">Nuestros Locales</h3>
+        <ul class="text-sm space-y-1 text-amber-100 list-none p-0 m-0">
+          <li><strong>Local Comas:</strong> Av. Universitaria Norte 4520, Comas</li>
+          <li><strong>Local Los Olivos:</strong> Av. Carlos Izaguirre 890, Los Olivos</li>
+          <li><strong>Horario:</strong> Lunes a domingo de 12:00 m. a 11:00 p. m.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold text-white mb-2">Enlaces Rápidos</h3>
+        <ul class="text-sm space-y-1 list-none p-0 m-0">
+          <li><a href="catalogo.html">Carta Digital y Armador de Pedido</a></li>
+          <li><a href="faq.html">Preguntas Frecuentes sobre Delivery</a></li>
+          <li><a href="contacto.html">Reservas, Reclamos y WhatsApp</a></li>
+          <li><a href="nosotros.html#creditos">Créditos de Imágenes y Licencias</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
