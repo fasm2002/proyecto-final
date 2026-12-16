@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería | Brasa Dorada Express</title>
+  <meta name="description" content="Galería de platos y locales de Brasa Dorada Express en Comas y Los Olivos.">
+  <meta name="keywords" content="galería Brasa Dorada, fotos pollo a la brasa">
+  <meta name="author" content="Equipo Desarrollo Web I - IESTP María Rosario Araoz Pinto">
+  <meta name="robots" content="index, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+  <header class="site-header">
+    <nav class="nav-flex" aria-label="Navegación principal">
+      <a href="index.html" class="brand-logo"><span class="brand-badge" aria-hidden="true">BD</span><span>Brasa Dorada Express</span></a>
+      <button type="button" id="btn-menu-toggle" class="menu-toggle-btn inline-flex items-center justify-center p-2 rounded-lg border border-stone-300 text-stone-900 hover:bg-stone-100" aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir o cerrar menú de navegación">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+      <ul id="nav-principal" class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="catalogo.html">Carta</a></li>
+          <li><a href="galeria.html" aria-current="page">Galería</a></li>
+          <li><a href="testimonios.html">Testimonios</a></li>
+          <li><a href="faq.html">Preguntas</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenido-principal" class="max-w-6xl mx-auto px-4 py-10">
+    <div class="mb-8"><span class="eslogan-pill">Nuestros sabores</span><h1 class="text-4xl font-bold mb-2">Galería de Platos y Locales</h1><p class="text-stone-700">Haz clic o presiona Enter para ampliar. Ilustraciones de referencia.</p></div>
+    <section class="grid-galeria" aria-label="Mosaico de 8 fotografías">
+      <figure class="galeria-item m-0" tabindex="0" role="button" data-titulo="Pollo a la brasa"><img src="img/pollo-entero.webp" srcset="img/pollo-entero-sm.webp 400w, img/pollo-entero.webp 800w" sizes="(max-width: 768px) 100vw, 300px" alt="Ilustración de referencia de pollo a la brasa" loading="lazy" width="800" height="500"><figcaption class="p-3 bg-white font-bold text-sm">Pollo a la brasa</figcaption></figure>
+      <figure class="galeria-item m-0" tabindex="0" role="button" data-titulo="Combo familiar"><img src="img/combo-familiar.webp" srcset="img/combo-familiar-sm.webp 400w, img/combo-familiar.webp 800w" sizes="(max-width: 768px) 100vw, 300px" alt="Ilustración de referencia de combo familiar" loading="lazy" width="800" height="500"><figcaption class="p-3 bg-white font-bold text-sm">Combo familiar</figcaption></figure>
+      <figure class="galeria-item m-0" tabindex="0" role="button" data-titulo="Anticuchos"><img src="img/anticuchos.webp" srcset="img/anticuchos-sm.webp 400w, img/anticuchos.webp 800w" sizes="(max-width: 768px) 100vw, 300px" alt="Ilustración de referencia de anticuchos" loading="lazy" width="800" height="500"><figcaption class="p-3 bg-white font-bold text-sm">Anticuchos</figcaption></figure>
+      <figure class="galeria-item m-0" tabindex="0" role="button" data-titulo="Salchipapa"><img src="img/salchipapa.webp" srcset="img/salchipapa-sm.webp 400w, img/salchipapa.webp 800w" sizes="(max-width: 768px) 100vw, 300px" alt="Ilustración de referencia de salchipapa" loading="lazy" width="800" height="500"><figcaption class="p-3 bg-white font-bold text-sm">Salchipapa</figcaption></figure>
+      <figure class="galeria-item m-0" tabindex="0" role="button" data-titulo="Local de Comas"><img src="img/local-comas.webp" srcset="img/local-comas-sm.webp 400w, img/local-comas.webp 800w" sizes="(max-width: 768px) 100vw, 300px" alt="Ilustración de referencia del local Comas" loading="lazy" width="800" height="500"><figcaption class="p-3 bg-white font-bold text-sm">Local de Comas</figcaption></figure>
+      <figure class="galeria-item m-0" tabindex="0" role="button" data-titulo="Local de Los Olivos"><img src="img/local-olivos.webp" srcset="img/local-olivos-sm.webp 400w, img/local-olivos.webp 800w" sizes="(max-width: 768px) 100vw, 300px" alt="Ilustración de referencia del local Los Olivos" loading="lazy" width="800" height="500"><figcaption class="p-3 bg-white font-bold text-sm">Local de Los Olivos</figcaption></figure>
+      <figure class="galeria-item m-0" tabindex="0" role="button" data-titulo="Chicha morada"><img src="img/chicha-morada.webp" srcset="img/chicha-morada-sm.webp 400w, img/chicha-morada.webp 800w" sizes="(max-width: 768px) 100vw, 300px" alt="Ilustración de referencia de chicha morada" loading="lazy" width="800" height="500"><figcaption class="p-3 bg-white font-bold text-sm">Chicha morada</figcaption></figure>
+      <figure class="galeria-item m-0" tabindex="0" role="button" data-titulo="Equipo de cocina"><img src="img/equipo-cocina.webp" srcset="img/equipo-cocina-sm.webp 400w, img/equipo-cocina.webp 800w" sizes="(max-width: 768px) 100vw, 300px" alt="Ilustración de referencia del equipo de cocina" loading="lazy" width="800" height="500"><figcaption class="p-3 bg-white font-bold text-sm">Equipo de cocina</figcaption></figure>
+    </section>
+    <div id="lightbox-modal" class="lightbox-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+      <div class="lightbox-dialog">
+        <div class="flex justify-between items-center mb-3"><p id="lightbox-caption" class="font-bold text-lg m-0"></p><button type="button" id="lightbox-close" class="px-3 py-1.5 bg-red-800 text-white rounded-lg font-bold">Cerrar (Esc)</button></div>
+        <img id="lightbox-img" src="" alt="" class="w-full max-h-[65vh] object-contain rounded-lg bg-stone-900">
+        <div class="flex justify-between mt-4"><button type="button" id="lightbox-prev" class="btn-brasa">← Anterior</button><button type="button" id="lightbox-next" class="btn-brasa">Siguiente →</button></div>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-flex">
+      <div>
+        <h2 class="text-xl font-bold text-white mb-2">Brasa Dorada Express</h2>
+        <p class="text-sm text-amber-100">«El sabor de la brasa, en tu mesa». Pollería artesanal con atención en local y delivery en Lima Norte desde 2019.</p>
+        <p class="text-xs text-amber-200 mt-2">Empresa ficticia creada con fines académicos · IESTP «María Rosario Araoz Pinto».</p>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold text-white mb-2">Nuestros Locales</h3>
+        <ul class="text-sm space-y-1 text-amber-100 list-none p-0 m-0">
+          <li><strong>Local Comas:</strong> Av. Universitaria Norte 4520, Comas</li>
+          <li><strong>Local Los Olivos:</strong> Av. Carlos Izaguirre 890, Los Olivos</li>
+          <li><strong>Horario:</strong> Lunes a domingo de 12:00 m. a 11:00 p. m.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold text-white mb-2">Enlaces Rápidos</h3>
+        <ul class="text-sm space-y-1 list-none p-0 m-0">
+          <li><a href="catalogo.html">Carta Digital y Armador de Pedido</a></li>
+          <li><a href="faq.html">Preguntas Frecuentes sobre Delivery</a></li>
+          <li><a href="contacto.html">Reservas, Reclamos y WhatsApp</a></li>
+          <li><a href="nosotros.html#creditos">Créditos de Imágenes y Licencias</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
